@@ -3,7 +3,7 @@
 * Now you can block a user.
 * See trends and their search URLs all from this app.
 * Retweets and Favorites Stats showing on Tweets Page.
-* Created on timestamp on tweets page.
+* Timestamp on tweets page.
 * Action bar controlled in Newsfeed page.
 * Bug Fixes and Improvements.
 * Color Branding.
